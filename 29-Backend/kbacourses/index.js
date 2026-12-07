@@ -1,0 +1,20 @@
+import express, { json } from "express"
+import router from "./router/route.js"
+import dotenv from "dotenv"
+import { admin } from "./router/adminroute.js"
+import { authenticate } from "./Middleware/auth.js"
+dotenv.config()
+const app=express()
+// const port=8001
+app.use(json())
+app.use('/user',router)
+app.use('/admin',authenticate,admin)
+app.get('/',(req,res)=>{
+    console.log("port");
+    res.send("trial")
+    
+})
+app.listen (process.env.PORT,()=>{
+console.log("app is listening to port no",process.env.PORT);
+
+})
