@@ -271,7 +271,8 @@ Or open it from the Applications menu.
 
 ### Connect Compass to Local MongoDB
 
-In Compass, use the default connection string:
+
+In Compass, click on `Add new connection` and use the default connection string:
 
 ```bash
 mongodb://localhost:27017
