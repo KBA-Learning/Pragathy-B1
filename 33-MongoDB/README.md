@@ -22,6 +22,11 @@ After installation, run the following commands:
 sudo systemctl start mongod
 ```
 
+If using Windows
+```bash
+net start MongoDB
+```
+
 ### Check MongoDB Status
 
 ```bash
