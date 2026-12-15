@@ -17,5 +17,6 @@ npm i mongoose
 
 ### Task
 
-1. Explore SQL Database (PostgreSQL/MySQL)
+1. Explore SQL Database (PostgreSQL/MySQL), create Students table and try out the queries given on previous day.
+
 
