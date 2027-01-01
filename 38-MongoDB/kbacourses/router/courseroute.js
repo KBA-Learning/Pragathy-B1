@@ -44,7 +44,7 @@ user.get('/getCourseImage', async (req, res) => {
             const imageBuffer = Buffer.from(result.image, "base64");
             const compressedImage = await sharp(imageBuffer).resize({ width: 300 }).jpeg({ quality: 70 }).toBuffer();
             res.set({
-                "Content-Type": "image/png",
+                "Content-Type": "image/jpeg",
             });
 
             res.send(compressedImage);
